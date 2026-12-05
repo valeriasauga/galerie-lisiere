@@ -426,54 +426,43 @@ h3 { font-size:1.45rem; line-height:1.15; }
 
 
 /* Icônes des réseaux sociaux */
-
 .footer .footer-links {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: flex-start;
-  gap: 12px 18px;
-  font-size: 0.75rem;
+  justify-content: center;
+  gap: 12px 20px;
+  grid-column: 1 / -1;
+  margin-top: 20px;
+  font-size: 12px;
 }
 
 .footer .footer-links .social-link {
-  display: inline-flex;
-  flex-direction: row;
+  display: inline-flex !important;
+  flex-direction: row !important;
   align-items: center;
-  justify-content: center;
   gap: 6px;
-  min-height: 28px;
+  min-height: 24px;
   white-space: nowrap;
 }
 
-/* Taille identique des trois icônes */
-
-.footer .footer-links .social-link svg {
-  display: block;
-  width: 18px;
-  height: 18px;
+.footer .footer-links svg {
+  display: inline-block !important;
+  width: 18px !important;
+  height: 18px !important;
   min-width: 18px;
   max-width: 18px;
-  flex-shrink: 0;
+  flex: 0 0 18px;
 }
-
-/* Alignement des mentions légales */
-
-.footer .footer-links a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 28px;
-}
-
-/* Copyright et retour en haut */
 
 .footer .footer-bottom {
+  grid-column: 1 / -1;
   display: flex;
-  flex-direction: row;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
+  margin-top: 25px;
   gap: 15px;
 }
 
@@ -485,35 +474,14 @@ h3 { font-size:1.45rem; line-height:1.15; }
   white-space: nowrap;
 }
 
-/* Version ordinateur */
-
-@media (min-width: 760px) {
-  .footer .footer-links {
-    grid-column: 2;
-    grid-row: 2;
-    margin-top: -35px;
-  }
-}
-
-/* Version mobile */
-
 @media (max-width: 759px) {
   .footer .footer-links {
-    justify-content: center;
     gap: 12px 16px;
-    font-size: 0.7rem;
-  }
-
-  .footer .footer-links .social-link svg {
-    width: 16px;
-    height: 16px;
-    min-width: 16px;
-    max-width: 16px;
+    font-size: 11px;
   }
 
   .footer .footer-bottom {
     flex-direction: column;
     text-align: center;
-    align-items: center;
   }
 }
