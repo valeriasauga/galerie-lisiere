@@ -423,3 +423,43 @@ h3 { font-size:1.45rem; line-height:1.15; }
   .footer .newsletter-submit { position:static; margin:12px 0 0; }
   .footer .footer-brand { margin-top:35px; }
 }
+
+/* Icônes des réseaux sociaux */
+
+.footer .footer-links {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-links .social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 24px;
+  white-space: nowrap;
+}
+
+.footer-links .social-link svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* Adaptation sur mobile */
+
+@media (max-width: 759px) {
+  .footer .footer-links {
+    justify-content: center;
+    gap: 12px 18px;
+  }
+
+  .footer-links .social-link {
+    font-size: 0.75rem;
+  }
+
+  .footer-links .social-link svg {
+    width: 18px;
+    height: 18px;
+  }
+}
